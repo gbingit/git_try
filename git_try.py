@@ -1,5 +1,3 @@
 a = 1
-b = 2
+b = a + 2
 print(a + b)
-c = 4
-print(a + c)
